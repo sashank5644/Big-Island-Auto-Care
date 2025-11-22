@@ -1,0 +1,152 @@
+{
+  "businessName": "Big Island Auto Care LLC",
+  "contact": {
+    "address": "1551 Auwae Rd, Hilo, HI 96720",
+    "phone": "(808) 238-8022",
+    "email": "bigislandautocare@gmail.com",
+    "instagram": "https://www.instagram.com/bigislandautocare/"
+  },
+  "description": "Big Island Auto Care is a family-owned and operated car detailing and refinishing business based in Hilo, Hawaii. We specialize in ceramic coatings, water spot removal, paint touch-ups, scratch removal, aluminum rim polishing, interior deep cleaning, exterior detailing, PPF installation and removal, and more.",
+  "hours": {
+    "Monday": "8:00 AM – 5:00 PM",
+    "Tuesday": "8:00 AM – 5:00 PM",
+    "Wednesday": "8:00 AM – 5:00 PM",
+    "Thursday": "8:00 AM – 5:00 PM",
+    "Friday": "8:00 AM – 5:00 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "reviews": [
+    {
+      "author": "Angie Hidemann",
+      "rating": 5,
+      "date": "a month ago",
+      "text": "Awesome work Kekoa did on my Camry. The inside was a kids mess and I came back to a fresh and clean vehicle! If you have kids I recommend the deluxe interior for a full clean and amazing job! Thank you for your service will definitely be coming back!"
+    },
+    {
+      "author": "Tony Barilla",
+      "rating": 5,
+      "date": "a month ago",
+      "text": "Just got my truck detailed today and damn all the scratches came out. He had to get paint from the auto store to do some touch ups and can’t tell anymore. Satisfied on customer service and his ability is unmatched! Been to a lot of detailers in Hilo but Shawn takes the win for sure. Thanks buddy"
+    },
+    {
+      "author": "Jeff Stanger",
+      "rating": 5,
+      "date": "4 years ago",
+      "text": "I never write reviews or get excited about getting my truck detailed until now. I can not express how awesome these guys are!!! Best detailing job ever!!! Guys are totally cool and explained what and why they did to my truck as I waited."
+    }
+  ],
+  "services": [
+    {
+      "category": "Exterior Services",
+      "items": [
+        {
+          "name": "Water Spot Removal & 2-Year Window Coating",
+          "price": "$460"
+        },
+        {
+          "name": "PPF Install & Removal",
+          "price": "$225"
+        },
+        {
+          "name": "Scratch Removals, Touch-Up Paint, Pinholes",
+          "price": "$225"
+        },
+        {
+          "name": "Over Spray Removal (Clay Mitt/Bar & Buff)",
+          "price": "$280",
+          "duration": "3 hrs 30 mins"
+        },
+        {
+          "name": "Painting / Paint Touch-Up",
+          "price": "$625"
+        },
+        {
+          "name": "Full Paint Correction & Medium to Small Scratch Removals",
+          "price": "$800"
+        },
+        {
+          "name": "5+ Year Ceramic Coating (Protective Coating for All Sizes)",
+          "price": "$1,500",
+          "note": "15 mins listed on booking but actual job time varies"
+        },
+        {
+          "name": "Glass Coating (5+ Years) Water Spot Removal & Treatment (All Sizes)",
+          "price": "$400"
+        }
+      ]
+    },
+    {
+      "category": "Interior Services",
+      "items": [
+        {
+          "name": "Extraction Heat Shampoo Stain Removal",
+          "price": "$300",
+          "duration": "3 hrs"
+        },
+        {
+          "name": "Engine Bay Cleaning",
+          "price": "$160",
+          "duration": "1 hr"
+        },
+        {
+          "name": "Anti-Bacterial Fogger / Cockroach Machine (Add-On)",
+          "price": "$50",
+          "duration": "30 mins"
+        },
+        {
+          "name": "Pick-Up & Drop-Off",
+          "price": "$30",
+          "duration": "30 mins"
+        }
+      ]
+    },
+    {
+      "category": "Interior + Exterior Packages",
+      "items": [
+        {
+          "name": "Express Interior & Exterior Detail (Full Size SUVs, Minivans, Trucks)",
+          "price": "$160",
+          "duration": "1 hr"
+        },
+        {
+          "name": "Express Interior & Exterior Detail (Compact & Standard Vehicles)",
+          "price": "$140",
+          "duration": "1 hr"
+        },
+        {
+          "name": "Deluxe Exterior & Express Interior Detail (All Sizes)",
+          "price": "$320",
+          "duration": "3 hrs"
+        }
+      ]
+    },
+    {
+      "category": "Memberships / Subscription Packages",
+      "items": [
+        {
+          "name": "6 Month Gold Member (Compact & Standard Size Cars)",
+          "description": "Includes 1 Deluxe + 5 Express Details"
+        },
+        {
+          "name": "7 Month Gold Member (Full/Mid Size SUVs, Trucks & Minivans)",
+          "description": "Includes 1 Deluxe + 5 Express Details"
+        },
+        {
+          "name": "2024 Monthly Express Detail for 1 Year (All Sizes)",
+          "description": "Limited slots. Includes monthly Express inside & out detailing."
+        }
+      ]
+    },
+    {
+      "category": "Large Vehicles",
+      "items": [
+        {
+          "name": "10+ Passenger Buses & Vans (Inside/Out)",
+          "price": "$300",
+          "duration": "4 hrs 30 mins"
+        }
+      ]
+    }
+  ]
+}
